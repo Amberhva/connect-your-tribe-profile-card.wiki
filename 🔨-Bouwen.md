@@ -1,4 +1,23 @@
 ## 🦖 Oude visitekaartje
-Als eerste stap heb ik tijdens het bouwen Node
+Ik ben terug gegaan naar mijn oude visitekaartje en heb eigenlijk alle bestanden die ik nodig heb (css, images etc.) toegevoegd aan het nieuwe connect-your-tribe-profile-card project. Ik heb de css en de images toegevoegd aan de `/public` map binnen het project.
+
+Ik zag ook dat de head, body en de footer verdeeld zijn in verschillende bestanden, niet meer in 1 bestand. Ik heb alle code wat in de head hoort, in de `head.ejs` gezet. Het visitekaartje van mij zelf heb ik in de `body.ejs` gezet. Ik had geen footer dus er kwam niets te staan in de `footer.ejs`.
+
+Ik moest alleen nog de data die ik op de whoisfdnd website heb ingevuld op mijn visitekaartje laten zien. Binnen de server `index.js` heb ik een url aangemaakt naar mijn id. Dit zorgt ervoor dat alleen mijn gegevens worden opgehaald.
+```js
+const url = "https://whois.fdnd.nl/api/v1/member/amber-van-der-reijden";
+```
+
+Met dit stukje code wordt mijn data ge-fetched van de server. De await zorgt ervoor dat eerst alles wordt ingeladen, en dan pas alle data wordt opgehaald.
+```js
+const data = await fetch(url).then((response) => response.json());
+```
+
+Wat hier gebeurt is dat de data moet worden gerendered in de `index.ejs`
+```js
+app.get("/", function (req, res) {
+    res.render("index", data);
+});
+```
 
 ## 🎇 Nieuwe visitekaartje
