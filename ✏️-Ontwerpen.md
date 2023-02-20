@@ -1,1 +1,2 @@
 ## 🎇 Nieuwe visitekaartje
+Omdat we nog maar ongeveer 3 dagen de tijd hadden om een nieuw profielkaartje te maken, wilde ik het mezelf niet al te moeilijk maken en heb ik besloten om geen volledige website te maken maar nogmaals een visitekaartje. Ik heb hieronder enkele schetsen van mijn nieuwe her-design.
