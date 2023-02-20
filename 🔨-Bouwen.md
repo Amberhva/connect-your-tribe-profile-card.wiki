@@ -13,11 +13,20 @@ Met dit stukje code wordt mijn data ge-fetched van de server. De await zorgt erv
 const data = await fetch(url).then((response) => response.json());
 ```
 
-Wat hier gebeurt is dat de data moet worden gerendered in de `index.ejs`
+Wat hier gebeurt, is dat de data moet worden gerendered in de `index.ejs`
 ```js
 app.get("/", function (req, res) {
     res.render("index", data);
 });
 ```
 
+Nu moet ik in de `index.ejs` de data natuurlijk laten zien. Voor mijn avatar heb ik in de whoisfdnd.nl mijn GitHub-profiel foto gepakt. Door de onderstaande code te gebruiken, heb ik mijn profielfoto van de database kunnen pakken, en kunnen gebruiken in mijn oude visitekaartje.
+```ejs
+<img src="<%= member.avatar %>" alt="Profile picture Amber" />
+```
+
+Ik heb naast een avatar ook mijn naam en achternaam van de database gepakt.
+```ejs
+<h1 class="name"><%= member.name %> <%= member.surname %></h1>
+```
 ## 🎇 Nieuwe visitekaartje
