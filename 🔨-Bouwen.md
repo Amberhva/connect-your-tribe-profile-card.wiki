@@ -30,4 +30,4 @@ Ik heb naast een avatar ook mijn naam en achternaam van de database gepakt.
 <h1 class="name"><%= member.name %> <%= member.surname %></h1>
 ```
 ## 🎇 Nieuwe visitekaartje
-Omdat ik het proces van Node installeren en het project opzetten al helemaal heb doorlopen, hoefde ik eigenlijk alleen maar te coderen en te stylen. Ik heb in de `head.ejs` een link gemaakt naar mijn css die in de `/public` map stond. Nadat ik een nieuw visitekaartje had gecodeerd, ging ik met `npm start` kijken of we wijzigingen goed zijn doorgevoerd. Eenmaal gelukt heb ik alles via GitHub Desktop gepushed naar mijn repository.
+Omdat ik het proces van Node installeren en het project opzetten al helemaal heb doorlopen, hoefde ik eigenlijk alleen maar te coderen en te stylen. Ik heb in de `head.ejs` een link gemaakt naar mijn css die in de `/public` map stond. Nadat ik een nieuw visitekaartje had gecodeerd, ging ik met `npm start` kijken of de wijzigingen goed zijn doorgevoerd. Eenmaal gelukt heb ik alles via GitHub Desktop gepushed naar mijn repository.
