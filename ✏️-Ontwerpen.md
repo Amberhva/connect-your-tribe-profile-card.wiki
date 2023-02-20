@@ -1,3 +1,1 @@
-## 🦖 Oude visitekaartje
-
 ## 🎇 Nieuwe visitekaartje
