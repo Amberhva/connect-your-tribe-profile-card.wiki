@@ -1,1 +1,4 @@
 ## 🗒️ Visitekaartje in Node
+Op verzoek van de leraar, heb ik alvast gekeken wat Node is. Het bleek dus dat Node te maken had met server side werken. Tijdens de colleges hebben we nog extra uitleg gekregen hierover en hebben we met z'n allen de opdracht samen gemaakt om elkaar ook te helpen. Het is namelijk voor iedereen nieuw. Ik heb voordat ik begon met werken, de README van de opdracht doorgenomen. Ik heb de README ook naast me gehouden tijdens het maken van mijn visitekaartje. In de README stond ook hoe je stapsgewijs de data van de server haalt en die in je visitekaartje stopt. 
+
+Nadat ik een beetje meer wist over Node, ben ik doorgegaan met het schetsen en re-designen van mijn visitekaartje.
